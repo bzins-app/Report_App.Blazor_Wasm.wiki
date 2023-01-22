@@ -1,0 +1,3 @@
+- Download the DB2OLEDB package to this page: https://learn.microsoft.com/en-us/host-integration-server/db2oledbv/installing-data-provider-version-6-0 
+- Visual C++ package is needed. You can download and install it from here: https://www.microsoft.com/en-us/download/details.aspx?id=40784
+- Install the package
